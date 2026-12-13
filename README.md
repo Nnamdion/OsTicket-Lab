@@ -104,8 +104,15 @@ If that link ever changes, go to <https://www.docker.com/products/docker-desktop
 6. Accept the license agreement if asked. You can skip signing in
 7. Wait for the whale icon to appear in your system tray (bottom-right of the taskbar; you may need to click the **^** arrow)
 8. Wait until the whale icon stops animating and Docker Desktop shows **Engine running** at the bottom-left
+## Screenshort
+<img width="883" height="629" alt="image" src="https://github.com/user-attachments/assets/ededb34d-68ae-460e-8623-ef9f02f2f0bf" />
+<img width="1146" height="501" alt="image" src="https://github.com/user-attachments/assets/2dda86c2-77b6-45a4-8a38-9453e7ea0c47" />
+<img width="966" height="800" alt="image" src="https://github.com/user-attachments/assets/463a25d0-e58e-4af9-89f6-d7cb233fcf75" />
+<img width="1241" height="634" alt="image" src="https://github.com/user-attachments/assets/e8683399-e20b-415e-bbe5-21fef3510ecd" />
 
-> [!IMPORTANT]
+
+> [!IMPORTANT]>
+
 > Docker must be fully running before any commands will work. Always check for the whale icon and the "Engine running" status first.
 
 ### Step 4: Verify Docker Is Installed
